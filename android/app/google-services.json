@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "532492033930",
+    "project_id": "fusionfiesta-app",
+    "storage_bucket": "fusionfiesta-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:532492033930:android:355f49424d25c899c43273",
+        "android_client_info": {
+          "package_name": "com.example.fusion_fiesta_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADqEP0-IziM59lCm58EpPYZv49TFY2HaI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
